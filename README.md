@@ -1,19 +1,24 @@
-# Case Study Analyzer
+<div align="center">
 
-**Turn any case study into structured, actionable intelligence in seconds.**
+![Case Study Analyzer: turn a case study into a brief you can act on](assets/banner.svg)
 
-Upload a PDF, Word doc, spreadsheet, or just paste text — pick an analytical lens (Product Manager, Consultant, AI/ML Specialist, Economist, and more) — and get a full breakdown: summary, deep analysis, key inferences, statistical evidence, anomalies, risks, recommendations, and follow-up questions. Powered by Groq's Llama 4 or Google Gemini, with a playful hand-drawn UI that feels refreshingly human.
+**Drop in a case study, pick a lens, get a structured brief: inferences, statistical evidence, anomalies, risks and recommendations.**
 
-[![Try It Live](https://img.shields.io/badge/Try_It_Live-case--agent-coral?style=for-the-badge&logo=vercel)](https://case-agent-5oxkxwc7j-warlord437s-projects.vercel.app/)
-[![Next.js](https://img.shields.io/badge/Next.js-16-black?style=flat-square&logo=next.js)](https://nextjs.org)
-[![TypeScript](https://img.shields.io/badge/TypeScript-5-blue?style=flat-square&logo=typescript)](https://typescriptlang.org)
-[![Deployed on Vercel](https://img.shields.io/badge/Vercel-deployed-black?style=flat-square&logo=vercel)](https://vercel.com)
+[![Try it live](https://img.shields.io/badge/try%20it-live-FF7A59?style=for-the-badge&logo=vercel&labelColor=3B1F2B)](https://case-agent-tau.vercel.app)
 
----
+[![ci](https://github.com/Warlord437/case-agent/actions/workflows/ci.yml/badge.svg)](https://github.com/Warlord437/case-agent/actions/workflows/ci.yml)
+[![Next.js 16](https://img.shields.io/badge/Next.js-16-black?logo=next.js)](https://nextjs.org)
+[![TypeScript](https://img.shields.io/badge/TypeScript-5-3178C6?logo=typescript&logoColor=white)](https://typescriptlang.org)
+[![Groq | Gemini](https://img.shields.io/badge/LLM-Groq%20%7C%20Gemini-F55036)](#llm-providers)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
-![Case Study Analyzer in action — upload a case study, pick a lens, get structured analysis](docs/screenshot.png)
+[Try it live](https://case-agent-tau.vercel.app) · [Quick start](#quick-start) · [How it works](#how-it-works) · [Add a provider](#adding-a-new-provider) · [Roadmap](#future-roadmap)
 
----
+</div>
+
+![Case Study Analyzer in action: upload a case study, pick a lens, get structured analysis](docs/screenshot.png)
+
+Upload a PDF, Word doc, spreadsheet or slide deck, or just paste text. Pick an analytical lens (Product Manager, Consultant, AI/ML Specialist, Economist and more) and get a full breakdown in ten sections. Powered by Groq's Llama 4 Scout or Google Gemini, with a playful hand-drawn UI. No API key? It still runs end to end with a built-in stub provider.
 
 ## The Problem
 
@@ -41,7 +46,7 @@ The result isn't a summary. It's a structured analytical brief you can act on.
 ## Quick Start
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/case-agent.git
+git clone https://github.com/Warlord437/case-agent.git
 cd case-agent
 npm install
 ```
@@ -120,11 +125,11 @@ backend/                       # Server code
 
 ## LLM Providers
 
-| Provider | Model | Speed | Free Tier | Setup |
-|----------|-------|-------|-----------|-------|
-| **Groq** (default) | Llama 4 Scout 17B | ~3-6s | 14,400 req/day | [console.groq.com/keys](https://console.groq.com/keys) |
-| **Gemini** | Gemini 2.0 Flash | ~5-10s | 1,500 req/day | [aistudio.google.com/apikey](https://aistudio.google.com/apikey) |
-| **Stub** | N/A | instant | unlimited | No key needed |
+| Provider | Default model | Env var | Free key |
+|----------|---------------|---------|----------|
+| **Groq** (checked first) | `meta-llama/llama-4-scout-17b-16e-instruct` | `GROQ_API_KEY` (model: `GROQ_MODEL`) | [console.groq.com/keys](https://console.groq.com/keys) |
+| **Gemini** | `gemini-2.0-flash` | `GEMINI_API_KEY` (model: `GEMINI_MODEL`) | [aistudio.google.com/apikey](https://aistudio.google.com/apikey) |
+| **Stub** | none | nothing to set | not needed, works offline |
 
 The app checks for `GROQ_API_KEY` first, then `GEMINI_API_KEY`, then falls back to the stub.
 
@@ -187,4 +192,4 @@ The app is configured for Vercel out of the box — `serverExternalPackages` for
 
 ## License
 
-MIT
+[MIT](LICENSE)
