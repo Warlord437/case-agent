@@ -4,15 +4,13 @@
 
 **Drop in a case study, pick a lens, get a structured brief: inferences, statistical evidence, anomalies, risks and recommendations.**
 
-[![Try it live](https://img.shields.io/badge/try%20it-live-FF7A59?style=for-the-badge&logo=vercel&labelColor=3B1F2B)](https://case-agent-tau.vercel.app)
-
 [![ci](https://github.com/Warlord437/case-agent/actions/workflows/ci.yml/badge.svg)](https://github.com/Warlord437/case-agent/actions/workflows/ci.yml)
 [![Next.js 16](https://img.shields.io/badge/Next.js-16-black?logo=next.js)](https://nextjs.org)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5-3178C6?logo=typescript&logoColor=white)](https://typescriptlang.org)
 [![Groq | Gemini](https://img.shields.io/badge/LLM-Groq%20%7C%20Gemini-F55036)](#llm-providers)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
-[Try it live](https://case-agent-tau.vercel.app) · [Quick start](#quick-start) · [How it works](#how-it-works) · [Add a provider](#adding-a-new-provider) · [Roadmap](#future-roadmap)
+[Quick start](#quick-start) · [How it works](#how-it-works) · [Add a provider](#adding-a-new-provider) · [Roadmap](#future-roadmap)
 
 </div>
 
@@ -193,3 +191,7 @@ The app is configured for Vercel out of the box — `serverExternalPackages` for
 ## License
 
 [MIT](LICENSE)
+
+---
+
+Maintained by **Tathagata Saha**, independent AI researcher. [Website](https://personal-website-omega-nine-33.vercel.app) · [GitHub](https://github.com/Warlord437)
